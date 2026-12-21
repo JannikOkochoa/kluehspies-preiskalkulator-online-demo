@@ -3777,7 +3777,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-20T05:16:38.302Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/klassenfahrt_groemitz_strand-221.jpg"
     },
@@ -3794,7 +3794,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-20T05:16:38.302Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/nb_015-2776.jpg"
     },
@@ -3811,7 +3811,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-20T05:16:38.302Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/nb_015-2776.jpg"
     },
@@ -3828,7 +3828,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-20T05:16:38.302Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/klassenfahrt_heino_klettern-521.jpg"
     },
@@ -3845,7 +3845,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-20T05:16:38.302Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/549333-465481-v3-p0-3539.png"
     },
@@ -3862,7 +3862,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-20T05:16:38.302Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/abenteuerteamparcours-6445.jpg"
     },
@@ -4168,7 +4168,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/klassenfahrt_eifel_pruem_jugendliche-388.jpg"
     },
@@ -4185,7 +4185,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/dsc05343-3587.jpg"
     },
@@ -4202,7 +4202,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/dsc05343-3587.jpg"
     },
@@ -4219,7 +4219,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/reken-klassenfahrtteamspieleccadobestock-4687.jpg"
     },
@@ -4236,7 +4236,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/reken-klassenfahrtteamspieleccadobestock-4687.jpg"
     },
@@ -4253,23 +4253,39 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [
         {
           "uid": "3416",
-          "name": "Bogenschießen inkl. Ausrüstung und Betreuung"
+          "name": "Bogenschießen inkl. Ausrüstung und Betreuung",
+          "publicPriceFromCents": 1400,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3417",
-          "name": "Schlauchboot-Tour inkl. Ausrüstung und Führung"
+          "name": "Schlauchboot-Tour inkl. Ausrüstung und Führung",
+          "publicPriceFromCents": 1800,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3419",
-          "name": "Eintritt Erlebnisland Irrgarten"
+          "name": "Eintritt Erlebnisland Irrgarten",
+          "publicPriceFromCents": 1200,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3420",
-          "name": "Eintritt Aquapark"
+          "name": "Eintritt Aquapark",
+          "publicPriceFromCents": 1300,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3422",
@@ -4291,23 +4307,39 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [
         {
           "uid": "3416",
-          "name": "Bogenschießen inkl. Ausrüstung und Betreuung"
+          "name": "Bogenschießen inkl. Ausrüstung und Betreuung",
+          "publicPriceFromCents": 1400,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3417",
-          "name": "Schlauchboot-Tour inkl. Ausrüstung und Führung"
+          "name": "Schlauchboot-Tour inkl. Ausrüstung und Führung",
+          "publicPriceFromCents": 1800,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3419",
-          "name": "Eintritt Erlebnisland Irrgarten"
+          "name": "Eintritt Erlebnisland Irrgarten",
+          "publicPriceFromCents": 1200,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3420",
-          "name": "Eintritt Aquapark"
+          "name": "Eintritt Aquapark",
+          "publicPriceFromCents": 1300,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3422",
@@ -4329,23 +4361,39 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [
         {
           "uid": "3416",
-          "name": "Bogenschießen inkl. Ausrüstung und Betreuung"
+          "name": "Bogenschießen inkl. Ausrüstung und Betreuung",
+          "publicPriceFromCents": 1400,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3417",
-          "name": "Schlauchboot-Tour inkl. Ausrüstung und Führung"
+          "name": "Schlauchboot-Tour inkl. Ausrüstung und Führung",
+          "publicPriceFromCents": 1800,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3419",
-          "name": "Eintritt Erlebnisland Irrgarten"
+          "name": "Eintritt Erlebnisland Irrgarten",
+          "publicPriceFromCents": 1200,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3420",
-          "name": "Eintritt Aquapark"
+          "name": "Eintritt Aquapark",
+          "publicPriceFromCents": 1300,
+          "publicPriceBasis": "perPerson",
+          "publicPriceSource": "https://www.klassenfahrten-kluehspies.de/aktiv-klassenfahrten/deutschland/rieste-am-alfsee/",
+          "publicPriceCheckedAt": "2026-12-21T23:05:42.326Z"
         },
         {
           "uid": "3422",
@@ -4367,7 +4415,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/klassenfahrt_brandenburg_gnewikow_wasserspass-485.jpg"
     },
@@ -4384,7 +4432,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/klassenfahrtbadschandaubogenschiec39fen_cc_joaquc3adncorbalc3a1n-3832.jpg"
     },
@@ -4401,7 +4449,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/img_3811-6402.jpg"
     },
@@ -4418,7 +4466,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/img_3811-6402.jpg"
     },
@@ -4435,7 +4483,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/adobestock_119614599_syda_productions-3806.jpeg"
     },
@@ -4452,7 +4500,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/adobestock_119614599_syda_productions-3806.jpeg"
     },
@@ -4469,7 +4517,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/schierke-klassenfahrtccadobestock-5572.jpg"
     },
@@ -4486,7 +4534,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/watt-1761.jpg"
     },
@@ -4503,7 +4551,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/klassenfahrt_schleiden_schueler_wandern-325.jpg"
     },
@@ -4520,7 +4568,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/04_windsurfen-782.jpg"
     },
@@ -4537,7 +4585,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/04_windsurfen-782.jpg"
     },
@@ -4554,7 +4602,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/04_windsurfen-782.jpg"
     },
@@ -4571,7 +4619,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/04_windsurfen-782.jpg"
     },
@@ -4588,7 +4636,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [
         {
           "uid": "3443",
@@ -4610,7 +4658,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/klassenfahrt_harz_sorge_haengebruecke_talsperre-380.jpg"
     },
@@ -4627,7 +4675,7 @@
       "inclusive": "Leistungen siehe Originalangebot",
       "freeRule": "",
       "image": "berlin-panorama.jpg",
-      "checkedAt": "2026-12-19T23:10:07.703Z",
+      "checkedAt": "2026-12-21T23:05:42.326Z",
       "programs": [],
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/standreasbergklassenfahrtwaldwanderungccadobestock-6529.png"
     },
@@ -20778,5 +20826,5 @@
       "imageUrl": "https://www.klassenfahrten-kluehspies.de/fileadmin/user_upload/stammdaten/klassenfahrt_wien_hofburg-639.jpg"
     }
   ],
-  "verifiedAt": "2026-12-21T15:44:27.013Z"
+  "verifiedAt": "2026-12-21T23:05:42.326Z"
 }
